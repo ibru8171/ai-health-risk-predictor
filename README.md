@@ -2,7 +2,9 @@
 
 > Explainable cardiometabolic risk screening (diabetes / heart disease) for clinics, health camps and corporate wellness programs.
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![tests](https://github.com/ibru8171/ai-health-risk-predictor/actions/workflows/tests.yml/badge.svg)](https://github.com/ibru8171/ai-health-risk-predictor/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+![🩺 AI Health Risk Predictor screenshot](docs/screenshot.png)
 
 ## The problem it solves
 
